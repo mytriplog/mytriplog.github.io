@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shizuoka Travel Weather</title>
+
   <style>
     body {
       margin: 0;
@@ -12,41 +13,39 @@
       background: #ffffff;
       font-family: Roboto, sans-serif;
     }
+
     .weather-section {
       margin-bottom: 24px;
-      width: 100%;
     }
   </style>
 </head>
 <body>
 
-  <!-- KOFU WEATHER -->
+  <!-- KOFU -->
   <div class="weather-section">
     <a class="weatherwidget-io"
        href="https://forecast7.com/en/35d66138d57/kofu/"
        data-label_1="KOFU"
-       data-label_2="YAMANASHI"
+       data-label_2="WEATHER"
        data-font="Roboto"
-       data-days="5"
-       data-theme="flat">
+       data-days="5">
        KOFU WEATHER
     </a>
   </div>
 
-  <!-- FUJI WEATHER -->
+  <!-- FUJI -->
   <div class="weather-section">
     <a class="weatherwidget-io"
-       href="https://forecast7.com/en/35d17n138d68/fuji/"
+       href="https://forecast7.com/en/35d16138d68/fuji/"
        data-label_1="FUJI"
-       data-label_2="SHIZUOKA"
+       data-label_2="WEATHER"
        data-font="Roboto"
-       data-days="5"
-       data-theme="flat">
+       data-days="5">
        FUJI WEATHER
     </a>
   </div>
 
-  <!-- WEATHER WIDGET SCRIPT -->
+  <!-- WIDGET SCRIPT : ONCE ONLY -->
   <script>
     !function(d,s,id){
       var js,fjs=d.getElementsByTagName(s)[0];
