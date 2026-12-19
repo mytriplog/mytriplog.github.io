@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shizuoka Travel Weather</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 12px;
+      background: #ffffff;
+      font-family: Roboto, sans-serif;
+    }
+
+    .weather-section {
+      margin-bottom: 24px;
+    }
+  </style>
+</head>
+<body>
+ 
+  <!-- FUJI -->
+  <div class="weather-section">
+    <a class="weatherwidget-io"
+       href="https://forecast7.com/en/35d16138d68/fuji/"
+       data-label_1="FUJI"
+       data-label_2="WEATHER"
+       data-font="Roboto"
+       data-days="5">
+       FUJI WEATHER
+    </a>
+  </div>
+
+  <!-- WIDGET SCRIPT : ONCE ONLY -->
+  <script>
+    !function(d,s,id){
+      var js,fjs=d.getElementsByTagName(s)[0];
+      if(!d.getElementById(id)){
+        js=d.createElement(s);
+        js.id=id;
+        js.src='https://weatherwidget.io/js/widget.min.js';
+        fjs.parentNode.insertBefore(js,fjs);
+      }
+    }(document,'script','weatherwidget-io-js');
+  </script>
+
+</body>
+</html>
